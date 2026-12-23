@@ -77,7 +77,7 @@ public class GestorMenu {
 
 	private static void generarEtiquetaPedido(Scanner sc, String[] platos, double[] precios) {
 		System.out.print("Introduce el pedido (formato idPlato:cantidad):");
-		String input=sc.next();
+		String input=sc.next().trim();
 		String[] datos=input.split(":");
 		String plato=platos[Integer.parseInt(datos[0])];
 		String codigo=platos[Integer.parseInt(datos[0])].substring(0,3).toUpperCase();
